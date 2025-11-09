@@ -1,0 +1,670 @@
+Algorithms for C Programming Assignments
+Basic Output and Input (Questions 1-3) 
+
+1. WAP in C to print Adamas University.
+1. START
+2. Display the string "Adamas University".
+3. STOP
+
+2. WAP in C to add two float numbers that have been given by the user.
+1. START
+2. Declare three floating-point variables: num1, num2, and sum.
+3. Prompt the user to enter the first floating-point number.
+4. Read and store the input in num1.
+5. Prompt the user to enter the second floating-point number.
+6. Read and store the input in num2.
+7. Calculate the sum: sum = num1 + num2.
+8. Display the result (sum).
+9. STOP
+
+3. WAP in C to subtract two float numbers that have been given by the user.
+1. START
+2. Declare three floating-point variables: num1, num2, and difference.
+3. Prompt the user to enter the first floating-point number (minuend).
+4. Read and store the input in num1.
+5. Prompt the user to enter the second floating-point number (subtrahend).
+6. Read and store the input in num2.
+7. Calculate the difference: difference = num1 - num2.
+8. Display the result (difference).
+9. STOP
+
+Arithmetic, Conversion, and Utility (Questions 4-15)
+4. WAP in C to print the multiplication table without using loop.
+1. START
+2. Declare an integer variable n.
+3. Prompt the user to enter an integer for the table.
+4. Read and store the input in n.
+5. Calculate and display the result of n \times 1, n \times 2, \ldots, n \times 10 using 10
+separate print statements.
+6. STOP (Note: This is impractical for large tables and is intended to force the use of
+multiple print statements or a recursive function, though the simple printing is the most
+direct interpretation).
+
+5. WAP in C to find out the ASCII value of a character taken from the user.
+TART
+
+2. Declare a character variable ch.
+
+3. Prompt the user to enter a character.
+
+4. Read and store the input in ch.
+
+5. Display the character ch and its corresponding ASCII value (by printing the character
+
+variable as an integer).
+
+6. STOP
+
+6. WAP in C to calculate the Simple Interest (S.I).
+
+1. START
+
+2. Declare four floating-point variables: principal, rate, time, and SI.
+
+3. Prompt the user to enter the Principal amount, Rate of Interest, and Time period (in
+
+years).
+
+4. Read the inputs and store them in principal, rate, and time.
+
+5. Calculate Simple Interest: SI = (principal \times rate \times time) / 100.
+
+6. Display the calculated Simple Interest (SI).
+
+7. STOP
+
+7. WAP in C to calculate the area of the circle.
+
+1. START
+
+2. Declare two floating-point variables: radius and area. Define \pi (Pi) as 3.14159.
+
+3. Prompt the user to enter the radius of the circle.
+
+4. Read and store the input in radius.
+
+5. Calculate the area: area = \pi \times radius \times radius.
+
+6. Display the calculated area.
+
+7. STOP
+
+8. WAP in C which will connect °F to °C and vice-versa.
+
+1. START
+
+2. Declare floating-point variables: temp, converted_temp.
+
+3. Declare an integer variable: choice.
+
+4. Prompt the user to choose conversion: 1 for F to C or 2 for C to F.
+
+5. Read and store the choice in choice.
+
+6. If choice is 1 (Fahrenheit to Celsius): a. Prompt for temperature in Fahrenheit. b. Read
+
+and store it in temp. c. Calculate: converted\_temp = (temp - 32) \times 5 / 9.
+
+7. Else if choice is 2 (Celsius to Fahrenheit): a. Prompt for temperature in Celsius. b. Read
+
+and store it in temp. c. Calculate: converted\_temp = (temp \times 9 / 5) + 32.
+
+8. Else (Invalid choice): a. Display an error message.
+
+9. Display the converted_temp.
+
+10. STOP
+
+9. WACP to swap 2 numbers using a 3rd variable.
+
+1. START
+
+2. Declare three integer variables: a, b, and temp.
+
+3. Prompt the user to enter two numbers.
+
+4. Read and store the inputs in a and b.
+
+5. Display the values of a and b before swapping.
+
+6. Swap Logic: a. temp = a b. a = b c. b = temp
+
+7. Display the values of a and b after swapping.
+
+8. STOP
+
+10. WACP to swap 2 numbers without using 3rd variable.
+
+1. START
+2. Declare two integer variables: a and b.
+
+3. Prompt the user to enter two numbers.
+
+4. Read and store the inputs in a and b.
+
+5. Display the values of a and b before swapping.
+
+6. Swap Logic (using addition/subtraction): a. a = a + b b. b = a - b c. a = a - b
+
+(Alternatively, use XOR: a = a ^ b; b = a ^ b; a = a ^ b)
+
+7. Display the values of a and b after swapping.
+
+8. STOP
+
+11. WACP to find the last digit of an integer using modulus operator and without using
+
+operator.
+
+1. START
+
+2. Declare an integer variable num and two integer variables last_digit_mod and
+
+last_digit_no_op.
+
+3. Prompt the user to enter an integer.
+
+4. Read and store the input in num.
+
+5. Using Modulo Operator: a. last_digit_mod = num % 10 b. Display last_digit_mod.
+
+6. Without Using Any Operator (Tricky/Conceptually Limited - Requires Type
+
+Casting/String Conversion): a. Convert the integer num to a string. b. Access the last
+
+character of the string. c. Convert the last character back to an integer. (This method
+
+violates the spirit of "without using operator" as string conversion and indexing are usually
+
+complex operations in C, but it's the only practical way without explicit arithmetic
+
+operators). d. Display the result.
+
+7. STOP
+
+12. WACP to calculate the Compound Interest (C.I).
+
+1. START
+
+2. Declare floating-point variables: P (Principal), R (Rate), T (Time), N (Compounding
+
+frequency per year), Amount, and CI.
+
+3. Prompt the user to enter P, R, T, and N.
+
+4. Read and store the inputs.
+
+5. Calculate Amount: Amount = P \times (1 + R / (N \times 100))^{N \times T}. (Requires
+
+the pow() function from math.h).
+
+6. Calculate Compound Interest: CI = Amount - P.
+
+7. Display the calculated CI.
+
+8. STOP
+
+13. WACP to find out the area and perimeter of rectangle.
+
+1. START
+
+2. Declare floating-point variables: length, width, area, and perimeter.
+
+3. Prompt the user to enter the length and width of the rectangle.
+
+4. Read and store the inputs in length and width.
+
+5. Calculate Area: area = length \times width.
+
+6. Calculate Perimeter: perimeter = 2 \times (length + width).
+
+7. Display the calculated area and perimeter.
+
+8. STOP
+
+14. WACP to print the floor and ceiling value of a positive and negative number.
+
+1. START
+
+2. Declare two floating-point variables: pos_num and neg_num. (Requires math.h for floor()
+
+and ceil()).
+
+3. Prompt the user to enter a positive number and a negative number.
+ Read and store the inputs in pos_num and neg_num.
+
+5. For Positive Number (pos_num): a. Calculate floor: floor(pos_num) b. Calculate ceiling:
+
+ceil(pos_num) c. Display both results.
+
+6. For Negative Number (neg_num): a. Calculate floor: floor(neg_num) b. Calculate
+
+ceiling: ceil(neg_num) c. Display both results.
+
+7. STOP
+
+15. WACP to find out the roots of a quadratic equation.
+
+1. START
+
+2. Declare floating-point variables: a, b, c (coefficients), discriminant, root1, root2, and
+
+realPart, imagPart.
+
+3. Prompt the user to enter coefficients a, b, c.
+
+4. Read and store the inputs.
+
+5. Calculate the discriminant: discriminant = b^2 - 4ac.
+
+6. Check the Discriminant: a. If discriminant > 0 (Two distinct real roots): i. root1 = (-b +
+
+\sqrt{discriminant}) / (2a) ii. root2 = (-b - \sqrt{discriminant}) / (2a) iii. Display root1 and
+
+root2. b. Else if discriminant == 0 (Two equal real roots): i. root1 = root2 = -b / (2a) ii.
+
+Display root1 and root2. c. Else (discriminant < 0, Two complex roots): i. realPart = -b /
+
+(2a) ii. imagPart = \sqrt{(-\text{discriminant})} / (2a) iii. Display the complex roots: root1 =
+
+realPart + i \text{ } imagPart and root2 = realPart - i \text{ } imagPart.
+
+7. STOP
+
+Conditional Logic (Questions 16-25)
+
+16. A coin has been tossed once WACP to check whether it's Head or Tail.
+
+1. START
+
+2. Declare a character variable result.
+
+3. Prompt the user to enter the coin toss result ('H' for Head, 'T' for Tail).
+
+4. Read and store the input in result.
+
+5. Check Condition: a. If result is 'H' (or 'h'): Display "It is Head". b. Else if result is 'T' (or
+
+'t'): Display "It is Tail". c. Else: Display "Invalid input".
+
+6. STOP
+
+17. WACP to check whether a number is positive or negative using a Ladder if else
+
+method.
+
+1. START
+
+2. Declare an integer variable num.
+
+3. Prompt the user to enter an integer.
+
+4. Read and store the input in num.
+
+5. Check Condition (Ladder if-else): a. If num > 0: Display "The number is Positive". b.
+
+Else if num < 0: Display "The number is Negative". c. Else (if num == 0): Display "The
+
+number is Zero".
+
+6. STOP
+
+18. WACP to find the greatest among 3 numbers using Ladder if else method.
+
+1. START
+
+2. Declare three integer variables: a, b, and c.
+
+3. Prompt the user to enter three numbers.
+
+4. Read and store the inputs in a, b, and c.
+
+5. Check Condition (Ladder if-else): a. If a > b AND a > c: Display a is the greatest. b.
+
+Else if b > c: Display b is the greatest. c. Else: Display c is the greatest.
+6. STOP
+
+19. WACP to check maximum among 3 numbers using nested if-else method.
+
+1. START
+
+2. Declare three integer variables: a, b, and c.
+
+3. Prompt the user to enter three numbers.
+
+4. Read and store the inputs in a, b, and c.
+
+5. Check Condition (Nested if-else): a. If a > b: i. If a > c: Display a is the maximum. ii.
+
+Else: Display c is the maximum. b. Else (b > a or b == a): i. If b > c: Display b is the
+
+maximum. ii. Else: Display c is the maximum.
+
+6. STOP
+
+20. WACP to check if a year is leap year or not.
+
+1. START
+
+2. Declare an integer variable year.
+
+3. Prompt the user to enter a year.
+
+4. Read and store the input in year.
+
+5. Leap Year Condition: a. If year is divisible by 400 (i.e., year % 400 == 0): i. Display year
+
+is a Leap Year. b. Else if year is divisible by 4 AND NOT divisible by 100 (i.e., year % 4 ==
+
+0 AND year % 100 != 0): i. Display year is a Leap Year. c. Else: i. Display year is NOT a
+
+Leap Year.
+
+6. STOP
+
+21. WACP to check whether the Roll Number 100 is present or not using if loop only.
+
+1. START
+
+2. Declare an integer variable roll_number.
+
+3. Prompt the user to enter a roll number.
+
+4. Read and store the input in roll_number.
+
+5. Check Condition (if loop/statement): a. If roll_number == 100: Display "Roll Number
+
+100 is Present". b. To complete the logic without an else: If roll_number != 100: Display
+
+"Roll Number 100 is NOT Present". (Note: The term "if loop" is typically a misuse; it
+
+should be "if statement").
+
+6. STOP
+
+22. WACP to check whether an integer is odd or even.
+
+1. START
+
+2. Declare an integer variable num.
+
+3. Prompt the user to enter an integer.
+
+4. Read and store the input in num.
+
+5. Check Condition: a. If num % 2 == 0: Display "The number is Even". b. Else: Display
+
+"The number is Odd".
+
+6. STOP
+
+23. WACP to check the greatest among two numbers.
+
+1. START
+
+2. Declare two integer variables: a and b.
+
+3. Prompt the user to enter two numbers.
+
+4. Read and store the inputs in a and b.
+
+5. Check Condition: a. If a > b: Display a is the greatest. b. Else if b > a: Display b is the
+
+greatest. c. Else: Display "Both numbers are equal".
+
+6. STOP
+
+24. WACP to check if a letter is vowel or consonant.
+
+1. START
+ Declare a character variable ch.
+
+3. Prompt the user to enter an alphabet.
+
+4. Read and store the input in ch.
+
+5. Convert to Lowercase (optional, but good practice): Convert ch to its lowercase
+
+equivalent.
+
+6. Check Condition: a. If ch is 'a' OR 'e' OR 'i' OR 'o' OR 'u': Display ch is a Vowel. b. Else:
+
+Display ch is a Consonant. (Note: A complete check would also verify the input is a letter).
+
+7. STOP
+
+25. WACP to find the size of integer, float, double and char.
+
+1. START
+
+2. Declare variables (optional, can use types directly): int_size, float_size, double_size,
+
+char_size.
+
+3. Use the sizeof() operator to find the size of each data type: a. int_size = sizeof(int) b.
+
+float_size = sizeof(float) c. double_size = sizeof(double) d. char_size = sizeof(char)
+
+4. Display the sizes for int, float, double, and char (typically in bytes).
+
+5. STOP
+
+Switch-Case Statements (Questions 26-30)
+
+26. WACP to create a Simple Calculator using Switch-case. The Program should take
+
+number inputs as an operator (+, -, *, /) from the user and display the result.
+
+1. START
+
+2. Declare floating-point variables: num1, num2, result.
+
+3. Declare a character variable: operator.
+
+4. Prompt the user to enter num1, the operator (+, -, *, /), and num2.
+
+5. Read and store the inputs.
+
+6. Use switch on the operator: a. Case '+': result = num1 + num2. Display result. BREAK.
+
+b. Case '-': result = num1 - num2. Display result. BREAK. c. Case '*': result = num1 *
+
+num2. Display result. BREAK. d. Case '/': i. If num2 == 0: Display "Error: Division by
+
+zero". ii. Else: result = num1 / num2. Display result. iii. BREAK. e. Default: Display "Error:
+
+Invalid operator".
+
+7. STOP
+
+27. WACP using Switch-case to check whether a given alphabet is a vowel or consonant.
+
+1. START
+
+2. Declare a character variable ch.
+
+3. Prompt the user to enter an alphabet.
+
+4. Read and store the input in ch.
+
+5. Use switch on the ch (include both lowercase and uppercase cases): a. Case 'a', 'A',
+
+'e', 'E', 'i', 'I', 'o', 'O', 'u', 'U': Display "Vowel". BREAK. b. Default: Display "Consonant".
+
+6. STOP
+
+28. WACP that calculates the total salary of an employee using Switch-case.
+
+1. START
+
+2. Declare variables: base_salary, total_salary (float), and grade (char/int).
+
+3. Prompt the user to enter the base salary and the employee's grade (e.g., 'A', 'B', 'C').
+
+4. Read and store the inputs.
+
+5. Use switch on the grade: (Apply different DA/HRA/Bonuses based on grade) a. Case
+
+'A': Add a high bonus/allowance to base_salary. BREAK. b. Case 'B': Add a medium
+
+bonus/allowance to base_salary. BREAK. c. Case 'C': Add a low bonus/allowance to
+base_salary. BREAK. d. Default: total_salary = base_salary (or display an error).
+
+6. Display the total_salary.
+
+7. STOP
+
+29. WACP using Switch-case to calculate the electricity bill based on units consumed.
+
+1. START
+
+2. Declare variables: units (int), bill_amount (float).
+
+3. Prompt the user to enter the total units consumed.
+
+4. Read and store the input in units.
+
+5. Use switch based on unit ranges (often implemented as nested if-else within the
+
+switch's cases on a derived category, or simply using if-else outside the switch, but here
+
+we enforce switch): a. Determine the tariff slab (e.g., 1 for 0-50 units, 2 for 51-100 units,
+
+etc.). b. Case 1 (0-50 units): Calculate bill at rate R1. BREAK. c. Case 2 (51-100 units):
+
+Calculate bill (R1 for first 50 + R2 for remaining). BREAK. d. ... (Additional cases for
+
+higher slabs). e. Default: Handle very high consumption or error.
+
+6. Display the bill_amount.
+
+7. STOP
+
+30. WACP using Switch-case to display the grade of a Student based on their marks.
+
+1. START
+
+2. Declare integer variables: marks, grade_indicator.
+
+3. Prompt the user to enter the student's marks (0-100).
+
+4. Read and store the input in marks.
+
+5. Derive a grade_indicator for the switch: grade_indicator = marks / 10. (This gives 10
+
+for 100, 9 for 90-99, 8 for 80-89, etc.)
+
+6. Use switch on grade_indicator: a. Case 10, 9: Display "Grade O/A+". BREAK. b. Case
+
+8: Display "Grade A". BREAK. c. Case 7: Display "Grade B". BREAK. d. Case 6: Display
+
+"Grade C". BREAK. e. Case 5, 4: Display "Grade D/E". BREAK. f. Default (0-3): Display
+
+"Fail/F Grade".
+
+7. STOP
+
+Loops and Series (Questions 31-35)
+
+31. WAP to print a multiplication table using for loop.
+
+1. START
+
+2. Declare integer variables: n and i.
+
+3. Prompt the user to enter a number n.
+
+4. Read and store the input in n.
+
+5. Start for loop: Initialize i = 1. Continue while i <= 10. Increment i by 1 after each iteration.
+
+a. Inside the loop, calculate the product: product = n * i. b. Display the equation: n x i =
+
+product.
+
+6. STOP
+
+32. WAP to find the sum of n natural numbers.
+
+1. START
+
+2. Declare integer variables: n, i, and sum (initialized to 0).
+
+3. Prompt the user to enter a positive integer n.
+
+4. Read and store the input in n.
+
+5. Start for loop: Initialize i = 1. Continue while i <= n. Increment i by 1. a. Inside the loop,
+
+update the sum: sum = sum + i.
+
+6. Display the final sum. (Alternative: Use the direct formula sum = n \times (n+1) / 2 withou
+ loop).
+
+7. STOP
+
+33. WAP to print a factorial of a number using for loop.
+
+1. START
+
+2. Declare integer variables: n and i.
+
+3. Declare a long long integer variable: factorial (initialized to 1).
+
+4. Prompt the user to enter a non-negative integer n.
+
+5. Read and store the input in n.
+
+6. Start for loop: Initialize i = 1. Continue while i <= n. Increment i by 1. a. Inside the loop,
+
+update the factorial: factorial = factorial * i.
+
+7. Display the calculated factorial of n.
+
+8. STOP
+
+34. WAP to print fibonacci series upto n terms.
+
+1. START
+
+2. Declare integer variables: n, i.
+
+3. Declare three integer variables for the series: t1 = 0, t2 = 1, and nextTerm.
+
+4. Prompt the user to enter the number of terms n.
+
+5. Read and store the input in n.
+
+6. Display the first two terms: t1 and t2.
+
+7. Start for loop: Initialize i = 3. Continue while i <= n. Increment i by 1. a. nextTerm = t1 +
+
+t2. b. Display nextTerm. c. Update terms: t1 = t2. d. Update terms: t2 = nextTerm.
+
+8. STOP
+
+35. WAP to print all the prime numbers between a certain range using for loop.
+
+1. START
+
+2. Declare integer variables: low, high (range boundaries), i, and j.
+
+3. Prompt the user to enter the lower and upper bounds (low and high).
+
+4. Read and store the inputs.
+
+5. Display a message indicating the range.
+
+6. Start Outer for loop: Initialize i = low. Continue while i <= high. Increment i. (This loop
+
+iterates through every number in the range). a. Assume i is prime: Set a flag variable
+
+(e.g., is_prime) to TRUE (1). b. Start Inner for loop (Check for factors): Initialize j = 2.
+
+Continue while j < i / 2 (or \sqrt{i}). Increment j. i. If i is divisible by j (i % j == 0): * Set
+
+is_prime to FALSE (0). * BREAK the inner loop. c. After Inner loop: If is_prime is TRUE
+
+(and i is not 0 or 1): i. Display i.
+
+7. STOP
